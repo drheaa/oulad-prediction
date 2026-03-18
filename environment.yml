@@ -1,0 +1,11 @@
+name: oulad-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy<2
+  - pandas
+  - pyarrow
+  - matplotlib
+  - scikit-learn
+  - jupyter

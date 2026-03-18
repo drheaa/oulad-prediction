@@ -1,0 +1,69 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# ======================
+# Jupyter
+# ======================
+.ipynb_checkpoints/
+
+# ======================
+# Environment
+# ======================
+.env
+.venv
+venv/
+env/
+ENV/
+
+# Conda
+conda-meta/
+*.conda
+
+# ======================
+# VS Code
+# ======================
+.vscode/
+
+# ======================
+# OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# Logs
+# ======================
+*.log
+
+# ======================
+# Large files / datasets
+# ======================
+Datasets/raw/
+Datasets/processed/
+*.csv
+*.parquet
+*.h5
+
+# (optional) allow small sample data
+!Datasets/sample/
+
+# ======================
+# Outputs
+# ======================
+results/
+outputs/
+models/
+*.pkl
+*.joblib
+
+# ======================
+# Temporary
+# ======================
+tmp/
+temp/
